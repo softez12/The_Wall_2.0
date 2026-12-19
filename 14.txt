@@ -1,0 +1,18 @@
+CSP2Launcher/
+├── CSP2Launcher.sln
+├── CSP2Launcher.vcxproj
+├── CSP2Launcher.vcxproj.filters
+├── main.cpp
+├── gui.hpp
+├── gui.cpp
+├── network.hpp
+├── network.cpp
+├── injector.hpp
+├── injector.cpp
+├── config.hpp
+├── config.cpp
+├── json.hpp
+├── resource.h
+├── resource.rc
+└── assets/
+    └── snowflake.png

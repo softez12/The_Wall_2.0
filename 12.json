@@ -1,0 +1,18 @@
+{
+  "cheats": [
+    {
+      "name": "NewYearAim",
+      "version": "1.0.0",
+      "downloadUrl": "https://example.com/cheats/NewYearAim.dll",
+      "hash": "sha256_hex_здесь",
+      "description": "Новогодний аимбот с красивым меню."
+    },
+    {
+      "name": "SnowESP",
+      "version": "1.0.2",
+      "downloadUrl": "https://example.com/cheats/SnowESP.dll",
+      "hash": "sha256_hex_здесь",
+      "description": "ESP с снежинками вместо боксов."
+    }
+  ]
+}
